@@ -1,0 +1,1 @@
+// Solution for LPJSPR01 on CodeChef
